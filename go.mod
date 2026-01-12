@@ -9,8 +9,3 @@ require (
 	github.com/ClickHouse/clickhouse-go/v2 v2.42.0
 )
 
-replace (
-	github.com/go-anyway/framework-config => ../core/config
-	github.com/go-anyway/framework-log => ../core/log
-	github.com/go-anyway/framework-trace => ../trace
-)
